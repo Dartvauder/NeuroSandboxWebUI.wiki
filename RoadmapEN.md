@@ -9,6 +9,5 @@ The project roadmap will be outlined here. It will be gradually supplemented.
 * Llama.cpp support
 * Face animation
 * Multimodal support
-* Stable diffusion integrate
 * We'll find out in the future...
 
