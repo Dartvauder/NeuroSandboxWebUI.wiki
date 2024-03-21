@@ -6,8 +6,10 @@ The project roadmap will be outlined here. It will be gradually supplemented.
 
 ## Plans to add:
 
-* Llama.cpp support
 * Face animation
-* Multimodal support
+* Multimodal support (For LLM)
+* Interface improvements
+* Project optimization
+* Expanded options for all models
 * We'll find out in the future...
 
