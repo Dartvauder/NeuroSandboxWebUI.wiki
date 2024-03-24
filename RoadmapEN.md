@@ -6,10 +6,18 @@ The project roadmap will be outlined here. It will be gradually supplemented.
 
 ## Plans to add:
 
-* Face animation
+### First:
+
 * Multimodal support (For LLM)
+* Lora and Upscale support (For Stable Diffusion)
 * Interface improvements
 * Project optimization
 * Expanded options for all models
-* We'll find out in the future...
+* Bugfixes
 
+### Second:
+
+* Face animation support
+* Stable Video Diffusion support (New tab)
+* TripoSR support (New tab)
+* AudioCraft support (New tab)
