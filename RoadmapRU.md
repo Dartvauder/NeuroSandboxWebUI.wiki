@@ -19,10 +19,10 @@
 ### Второстепенно:
 
 * Поддержка анимации лица (Для LLM)
+* Поддержка LibreTranslate (Для LLM)
 * Поддержка Stable Video Diffusion
 * Поддержка TripoSR
 * Поддержка AudioCraft
-* Поддержка LibreTranslate (Для LLM)
 * Расширения и настройки интерфейса
 * Загрузчик моделей
 
