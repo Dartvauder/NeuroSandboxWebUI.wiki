@@ -8,8 +8,8 @@
 
 ### Первым делом:
 
-* Multimodal поддержка (Для LLM)
-* Поддержка Lora и Upscale (Для Stable Diffusion)
+* Multimodal Llava 1.6 и qLora поддержка (Для LLM)
+* Поддержка Lora, Upscale и img2img (Для Stable Diffusion)
 * Улучшение интерфейса
 * Оптимизация проекта
 * Расширенные возможности для всех моделей
@@ -17,7 +17,7 @@
 
 ### Второстепенно:
 
-* Поддержка анимации лица со звуком
-* Поддержка Stable Video Diffusion (Новая вкладка)
-* Поддержка TripoSR (Новая вкладка)
-* Поддержка AudioCraft (Новая вкладка)
+* Поддержка анимации лица
+* Поддержка Stable Video Diffusion
+* Поддержка TripoSR
+* Поддержка AudioCraft
