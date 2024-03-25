@@ -19,9 +19,9 @@ The project roadmap will be outlined here. It will be gradually supplemented
 ### Second:
 
 * Face animation support
-* Stable Video Diffusion support (New tab)
-* TripoSR support (New tab)
-* AudioCraft support (New tab)
+* Stable Video Diffusion support
+* TripoSR support
+* AudioCraft support
 * LibreTranslate support (For LLM)
 * Extensions and interface settings
 * Model downloader
