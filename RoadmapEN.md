@@ -8,8 +8,9 @@ The project roadmap will be outlined here. It will be gradually supplemented
 
 ### First:
 
-* Multimodal support (For LLM)
-* Lora and Upscale support (For Stable Diffusion)
+* Multimodal Llava 1.6 and qLora support (For LLM)
+* Lora, Upscale and img2img support (For Stable Diffusion)
+* `Stop generation` button
 * Interface improvements
 * Project optimization
 * Expanded options for all models
@@ -21,3 +22,6 @@ The project roadmap will be outlined here. It will be gradually supplemented
 * Stable Video Diffusion support (New tab)
 * TripoSR support (New tab)
 * AudioCraft support (New tab)
+* LibreTranslate support (For LLM)
+* Extensions and interface settings
+*
