@@ -24,4 +24,4 @@ The project roadmap will be outlined here. It will be gradually supplemented
 * AudioCraft support (New tab)
 * LibreTranslate support (For LLM)
 * Extensions and interface settings
-*
+* Model downloader
