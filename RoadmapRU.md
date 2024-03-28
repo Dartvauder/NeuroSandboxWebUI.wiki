@@ -22,7 +22,6 @@
 * Поддержка LibreTranslate (Для LLM)
 * Поддержка Stable Video Diffusion
 * Поддержка TripoSR
-* Поддержка AudioCraft
 * Расширения и настройки интерфейса
 * Загрузчик моделей
 
