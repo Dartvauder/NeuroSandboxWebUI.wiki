@@ -22,6 +22,5 @@ The project roadmap will be outlined here. It will be gradually supplemented
 * LibreTranslate support (For LLM)
 * Stable Video Diffusion support
 * TripoSR support
-* AudioCraft support
 * Extensions and interface settings
 * Model downloader
