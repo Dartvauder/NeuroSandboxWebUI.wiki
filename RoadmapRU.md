@@ -9,7 +9,7 @@
 ### Первым делом:
 
 * Поддержка multimodal Llava 1.6 и qLora (Для LLM)
-* Поддержка Lora, Upscale и img2img (Для Stable Diffusion)
+* Поддержка Lora и Upscale (Для Stable Diffusion)
 * Кнопка `stop generation`
 * Улучшение интерфейса
 * Оптимизация проекта
@@ -23,6 +23,6 @@
 * Поддержка Stable Video Diffusion
 * Поддержка TripoSR
 * Расширения и настройки интерфейса
-* Загрузчик моделей
+* Загрузчик моделей (LLM и Stable Diffusion)
 
  
