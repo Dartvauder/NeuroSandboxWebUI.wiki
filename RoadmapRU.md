@@ -9,7 +9,7 @@
 ### Первым делом:
 
 * Поддержка multimodal Llava 1.6 и qLora (Для LLM)
-* Поддержка Lora и Upscale (Для Stable Diffusion)
+* Поддержка Lora (Для Stable Diffusion)
 * Кнопка `stop generation`
 * Улучшение интерфейса
 * Оптимизация проекта
