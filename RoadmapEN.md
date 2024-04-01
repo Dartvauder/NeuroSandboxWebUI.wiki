@@ -9,7 +9,7 @@ The project roadmap will be outlined here. It will be gradually supplemented
 ### First:
 
 * Multimodal Llava 1.6 and qLora support (For LLM)
-* Lora and Upscale support (For Stable Diffusion)
+* Lora support (For Stable Diffusion)
 * `Stop generation` button
 * Interface improvements
 * Project optimization
