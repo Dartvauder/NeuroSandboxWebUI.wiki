@@ -20,6 +20,7 @@ The project roadmap will be outlined here. Gradually it will change
 
 * Face animation support (For LLM)
 * LibreTranslate support (For LLM)
+* WebSearch support (for LLM)
 * Stable Video Diffusion support
 * TripoSR support
 * Extensions and interface settings
