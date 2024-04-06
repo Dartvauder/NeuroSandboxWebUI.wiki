@@ -10,7 +10,6 @@ The project roadmap will be outlined here. Gradually it will change
 
 * Multimodal Llava 1.6 and qLora support (For LLM)
 * Lora support (For Stable Diffusion)
-* `Stop generation` button
 * Interface improvements
 * Project optimization
 * Expanded options for all models
@@ -20,7 +19,7 @@ The project roadmap will be outlined here. Gradually it will change
 
 * Face animation support (For LLM)
 * LibreTranslate support (For LLM)
-* WebSearch support (for LLM)
+* WebSearch support (For LLM)
 * Stable Video Diffusion support
 * TripoSR support
 * Extensions and interface settings
