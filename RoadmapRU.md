@@ -9,7 +9,8 @@
 ### Первым делом:
 
 * Поддержка multimodal Llava 1.6 и qLora (Для LLM)
-* Поддержка Lora (Для Stable Diffusion)
+* Поддержка Stable Video Diffusion
+* Загрузчик моделей (LLM и Stable Diffusion)
 * Улучшение интерфейса
 * Оптимизация проекта
 * Расширенные возможности для всех моделей
@@ -20,9 +21,7 @@
 * Поддержка анимации лица (Для LLM)
 * Поддержка LibreTranslate (Для LLM)
 * Поддержка веб поиска (Для LLM)
-* Поддержка Stable Video Diffusion
 * Поддержка TripoSR
 * Расширения и настройки интерфейса
-* Загрузчик моделей (LLM и Stable Diffusion)
 
  
