@@ -9,7 +9,6 @@ The project roadmap will be outlined here. Gradually it will change
 ### First:
 
 * Multimodal Llava 1.6 and qLora support (For LLM)
-* Lora support (For Stable Diffusion)
 * Interface improvements
 * Project optimization
 * Expanded options for all models
