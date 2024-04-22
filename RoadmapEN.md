@@ -12,7 +12,6 @@ The project roadmap will be outlined here. Gradually it will change
 * Stable Video Diffusion support
 * Model downloader (LLM and Stable Diffusion)
 * interface settings
-
 * Interface improvements
 * Project optimization
 * Expanded options for all models
