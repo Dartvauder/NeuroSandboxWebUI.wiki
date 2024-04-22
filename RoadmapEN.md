@@ -11,6 +11,8 @@ The project roadmap will be outlined here. Gradually it will change
 * Multimodal Llava 1.6 and qLora support (For LLM)
 * Stable Video Diffusion support
 * Model downloader (LLM and Stable Diffusion)
+* interface settings
+
 * Interface improvements
 * Project optimization
 * Expanded options for all models
@@ -22,4 +24,4 @@ The project roadmap will be outlined here. Gradually it will change
 * LibreTranslate support (For LLM)
 * WebSearch support (For LLM)
 * TripoSR support
-* Extensions and interface settings
+* Extensions
