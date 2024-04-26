@@ -8,7 +8,6 @@ The project roadmap will be outlined here. Gradually it will change
 
 ### First:
 
-* Model downloader (LLM and Stable Diffusion)
 * Portable version
 * Interface improvements
 * Project optimization
