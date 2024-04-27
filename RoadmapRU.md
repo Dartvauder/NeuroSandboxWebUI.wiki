@@ -18,7 +18,4 @@
 
 * Поддержка multimodal Llava 1.6 и qLora (Для LLM)
 * Поддержка анимации лица (Для LLM)
-* Поддержка LibreTranslate (Для LLM)
 * Поддержка веб поиска (Для LLM)
-
- 
