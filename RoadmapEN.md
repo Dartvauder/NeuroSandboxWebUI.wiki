@@ -11,9 +11,7 @@ The project roadmap will be outlined here. Gradually it will change
 * Multimodal Llava 1.6 and qLora support (For LLM)
 * WebSearch support (For LLM)
 * Portable version
-* Interface improvements
 * Project optimization
-* Expanded options for all models
 * Bugfixes
 
 ### Second:
