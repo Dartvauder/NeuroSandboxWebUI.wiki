@@ -1,4 +1,4 @@
-# Welcome to the NeuroChatWebUI Roadmap!
+# Welcome to the NeuroSandboxWebUI Roadmap!
 
 ![image](https://github.com/Dartvauder/NeuroSandboxWebUI/assets/140557322/e0d9a28f-8b69-4c08-99d8-71c6273bbd87)
 
