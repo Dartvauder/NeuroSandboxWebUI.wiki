@@ -1,3 +1,0 @@
-![image](https://github.com/Dartvauder/NeuroSandboxWebUI/assets/140557322/6541b7ef-a4d6-4fee-b18f-f9508189860f)
-
-### Soon...
