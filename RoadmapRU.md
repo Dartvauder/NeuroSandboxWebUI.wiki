@@ -1,6 +1,6 @@
 # Добро пожаловать на дорожную карту НейроЧатWebUI!
 
-![3 (1)](https://github.com/Dartvauder/NeuroChatWebUI/assets/140557322/d7cb476b-6d41-4ab3-9d17-45a367e48a36)
+![image](https://github.com/Dartvauder/NeuroSandboxWebUI/assets/140557322/e0d9a28f-8b69-4c08-99d8-71c6273bbd87)
 
 Дорожная карта проекта будет изложена здесь. Постепенно она будет изменяться
 
