@@ -6,9 +6,7 @@
 
 ### BugTracker:
 
-LLM: WebSearch not working
-
-TTS-STT: Models do not unload after use 
+LLM: WebSearch not working, multimodal only works with transformers 
 
 StableDiffusion: AnimateDiff generates in poor quality 
 
@@ -18,4 +16,4 @@ ZeroScope 2: Video quality enhancement doesn't work
 
 Wav2Lip: poor quality
 
-General: Stop generation button only half works, loading messages for some models are reported even if they are already loaded
+General: Stop generation button only half works
