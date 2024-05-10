@@ -9,4 +9,3 @@ The project roadmap will be outlined here. Gradually it will change
 * Portable version
 * Project optimization
 * Bugfixes
-* Face animation support (For LLM)
