@@ -6,9 +6,9 @@
 
 ### ТрекерОшибок:
 
-LLM: WebSearch не работает; Multimodal работает только с transformers
+LLM: WebSearch работает очень странно
 
-StableDiffusion: AnimateDiff генерируется в низком качестве; Процесс CodeFormer работает и сохраняется куда нужно, но изображение в интерфейс не переносится
+StableDiffusion: AnimateDiff video2video не работает
 
 AudioCraft: MultiBand Diffusion не работает со звуком длительностью более 10 секунд
 
