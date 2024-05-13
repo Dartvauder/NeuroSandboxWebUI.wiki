@@ -6,14 +6,14 @@
 
 ### ТрекерОшибок:
 
-LLM: WebSearch работает очень странно
+* LLM: WebSearch работает очень странно
 
-StableDiffusion: AnimateDiff video2video не работает
+* StableDiffusion: AnimateDiff video2video не работает
 
-AudioCraft: MultiBand Diffusion не работает со звуком длительностью более 10 секунд
+* AudioCraft: MultiBand Diffusion не работает со звуком длительностью более 10 секунд
 
-ZeroScope 2: Улучшение качества видео не работает
+* ZeroScope 2: Улучшение качества видео не работает
 
-Wav2Lip: Плохое качество
+* Wav2Lip: Плохое качество
 
-Общее: Кнопка остановки генерации работает только наполовину
+* Общее: Кнопка остановки генерации работает только наполовину
