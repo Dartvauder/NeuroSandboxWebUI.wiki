@@ -6,14 +6,14 @@
 
 ### BugTracker:
 
-LLM: WebSearch working so strange
+* LLM: WebSearch working so strange
 
-StableDiffusion: AnimateDiff video2video doesn't work
+* StableDiffusion: AnimateDiff video2video doesn't work
 
-AudioCraft: MultiBand Diffusion does not work with audio longer than 10 seconds
+* AudioCraft: MultiBand Diffusion does not work with audio longer than 10 seconds
 
-ZeroScope 2: Video quality enhancement doesn't work
+* ZeroScope 2: Video quality enhancement doesn't work
 
-Wav2Lip: Poor quality
+* Wav2Lip: Poor quality
 
-General: Stop generation button only half works
+* General: Stop generation button only half works
