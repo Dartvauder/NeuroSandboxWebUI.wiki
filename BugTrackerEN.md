@@ -6,9 +6,9 @@
 
 ### BugTracker:
 
-LLM: WebSearch not working; Multimodal only works with transformers 
+LLM: WebSearch working so strange
 
-StableDiffusion: AnimateDiff generates in poor quality; CodeFormer process works and is saved where needed, but the image is not transferred to the interface 
+StableDiffusion: AnimateDiff video2video doesn't work
 
 AudioCraft: MultiBand Diffusion does not work with audio longer than 10 seconds
 
