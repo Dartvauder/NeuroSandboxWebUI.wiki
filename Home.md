@@ -50,7 +50,7 @@
 
 # Image:
 
-### StableDiffusion - has twenty sub-tabs:
+### StableDiffusion - has twenty one sub-tabs:
 
 #### txt2img:
 
