@@ -1,4 +1,4 @@
-# Welcome to wiki!
+# ![wiki](https://github.com/user-attachments/assets/b917dc95-5c96-4aad-a1a8-45c917fc36dc)
 
 * EN: https://github.com/Dartvauder/NeuroSandboxWebUI/wiki/EN‐Wiki
 
